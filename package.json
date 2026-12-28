@@ -1,0 +1,18 @@
+{
+  "name": "shrimpreview",
+  "version": "0.1.1",
+  "scripts": {
+    "test": "node --test test.mjs",
+    "build": "node build.mjs"
+  },
+  "keywords": [],
+  "author": "陈皮抓虾",
+  "license": "MIT",
+  "description": "虾复盘 · 在本机核对同花顺历史成交并重放仓位规则",
+  "dependencies": {
+    "esbuild": "^0.25.12",
+    "fflate": "^0.8.2",
+    "papaparse": "^5.5.3",
+    "pdfjs-dist": "^4.10.38"
+  }
+}

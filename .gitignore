@@ -1,0 +1,13 @@
+node_modules/
+dist/
+*.pdf
+*.xlsx
+*.xls
+*.csv
+!example.csv
+*.log
+*.zip
+*.png
+*.mp4
+.env*
+.DS_Store
